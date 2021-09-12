@@ -1,4 +1,17 @@
-## Creating a new request
+# Installation
+
+## Using npm
+```
+    npm i @izzius94/express-request-validator
+```
+
+## Using yarn
+```
+    yarn add @izzius94/express-request-validator
+```
+
+## Usage
+### Creating a new request
 To create a new request validation class just create a class extending HttpRequest from the package
 
 ```typescript
@@ -13,7 +26,7 @@ export default class :className extends HttpRequest {
 }
 ```
 
-## Creating a new request using the cli command
+### Creating a new request using the cli command
 ```
     npx @izzius94/express-request-validator create <className>
 ```
