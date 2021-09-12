@@ -1,3 +1,4 @@
 ---
 das.md: rules/Registering custom rules.md
 Rules.md: rules/Home.md
+rules/Home.md: rules/Available rules.md
