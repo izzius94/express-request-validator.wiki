@@ -1,4 +1,34 @@
-# Creating a new request
+## Creating a new request
+To create a new request validation class just create a class extending HttpRequest from the package
+
+```typescript
+import {HttpRequest} from '@izzius94/express-request-validator';
+
+export default class :className extends HttpRequest {
+    protected rules() {
+        // Define here your rules
+        return {
+        }
+    }
+}
+```
+
+## Creating a new request using the cli command
 ```
     npx @izzius94/express-request-validator create <className>
+```
+
+Launching the command will show you the helper
+```
+    npx @izzius94/express-request-validator create --help
+    
+    Positionals:
+    class  The name of the class of the request                [string] [required]
+
+    Options:
+      --help     Show help                                                 [boolean]
+      --version  Show version number                                       [boolean]
+      --path     The path to the save the generated request validation file
+           [default: "/home/izzius/projects/TS Framework/express-request-validator"]
+      --force    Force overwrite of the file              [boolean] [default: false]
 ```
