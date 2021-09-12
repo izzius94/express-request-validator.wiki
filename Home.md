@@ -1,3 +1,5 @@
+This library use [validatorjs](https://www.npmjs.com/package/validatorjs) to implement a similar way to handle request like [laravel](https://laravel.com/docs/8.x/requests).
+
 # Installation
 
 ## Using npm
