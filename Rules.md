@@ -64,12 +64,12 @@ The field under validation must have an integer value.
 
 ### max:value
 Validate that an attribute is no greater than a given size
-Note: Maximum checks are inclusive.
+**Note**: Maximum checks are inclusive.
 
 ### min:value
 Validate that an attribute is at least a given size.
 
-Note: Minimum checks are inclusive.
+**Note**: Minimum checks are inclusive.
 
 ### not_in:foo,bar,...
 The field under validation must not be included in the given list of values.
@@ -93,29 +93,59 @@ The field under validation must be present and not empty unless the anotherfield
 The field under validation must be present and not empty only if any of the other specified fields are present.
 
 ### required_with_all:foo,bar,...
-
-
 The field under validation must be present and not empty only if all of the other specified fields are present.
-required_without:foo,bar,...
 
+### required_without:foo,bar,...
 The field under validation must be present and not empty only when any of the other specified fields are not present.
-required_without_all:foo,bar,...
 
+### required_without_all:foo,bar,...
 The field under validation must be present and not empty only when all of the other specified fields are not present.
-same:attribute
 
+### same:attribute
 The given field must match the field under validation.
-size:value
 
+### size:value
 The field under validation must have a size matching the given value. For string data, value corresponds to the number of characters. For numeric data, value corresponds to a given integer value.
-string
 
+### string
 The field under validation must be a string.
-url
 
+### url
 Validate that an attribute has a valid URL format
-regex:pattern
 
+### regex:pattern
 The field under validation must match the given regular expression.
 
-Note: When using the regex pattern, it may be necessary to specify rules in an array instead of using pipe delimiters, especially if the regular expression contains a pipe character. For each backward slash that you used in your regex pattern, you must escape each one with another backward slash.
+**Note**: When using the regex pattern, it may be necessary to specify rules in an array instead of using pipe delimiters, especially if the regular expression contains a pipe character. For each backward slash that you used in your regex pattern, you must escape each one with another backward slash.
+
+## Registering custom rules
+To register your own custom rules use the attribute `_asyncs`.
+name is the name of your rule, fn is the function used to run the validation, message is the defualt error message.
+
+
+```typescript
+import {HttpRequest} from '@izzius94/express-request-validator';
+
+export default class Password extends HttpRequest {
+    protected readonly _async = [{
+        name: 'check_user',
+        fn: (value, args, attribute, passes) {
+            User.find({email: value}).then(user => {
+                if (user) {
+                    passes()
+                } else {
+                    passes(false)
+                }
+            })
+        },
+        message: 'User not found'
+    }];
+    
+    protected rules() {
+        return {
+            email: 'required|email|check_user'
+        }
+    }
+}
+
+```
