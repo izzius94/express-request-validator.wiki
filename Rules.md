@@ -2,6 +2,8 @@
 
 Validation rules do not have an implicit 'required'. If a field is undefined or an empty string, it will pass validation. If you want a validation to fail for undefined or '', use the required rule.
 
+**Note**: this section is basically a copy/paste of validatorjs README.md available rules section.
+
 ### accepted
 The field under validation must be yes, on, 1 or true. This is useful for validating "Terms of Service" acceptance.
 
@@ -117,35 +119,3 @@ Validate that an attribute has a valid URL format
 The field under validation must match the given regular expression.
 
 **Note**: When using the regex pattern, it may be necessary to specify rules in an array instead of using pipe delimiters, especially if the regular expression contains a pipe character. For each backward slash that you used in your regex pattern, you must escape each one with another backward slash.
-
-## Registering custom rules
-To register your own custom rules use the attribute `_asyncs`.
-name is the name of your rule, fn is the function used to run the validation, message is the defualt error message.
-
-
-```typescript
-import {HttpRequest} from '@izzius94/express-request-validator';
-
-export default class Password extends HttpRequest {
-    protected readonly _async = [{
-        name: 'check_user',
-        fn: (value, args, attribute, passes) {
-            User.find({email: value}).then(user => {
-                if (user) {
-                    passes()
-                } else {
-                    passes(false)
-                }
-            })
-        },
-        message: 'User not found'
-    }];
-    
-    protected rules() {
-        return {
-            email: 'required|email|check_user'
-        }
-    }
-}
-
-```
