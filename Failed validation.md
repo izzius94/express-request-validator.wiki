@@ -1,20 +1,27 @@
 # Failed validation
-When a validation fail it will rise a ValidationExcpetion.
-This exception extend the Error class built on nodejs adding the following attributes:
+When a validation fail it will rise a `ValidationException`.
+This exception extend the `Error` class built on nodejs adding the following attributes:
 * code
 * body
 
-`code` will contain the http status code to send to the client, by default its value is 422, but you can overwrite it by settig the _code property in your request class.
+This exception is raised throgh the method fail passing the _code and _body attributes of your request class.
 
-`body` will contain the _body attribute of your request class. By default the it structured like this:
+`_code` will contain the http status code to send to the client, by default its value is 422.
+
+`body` will contain body to send to the client. By default the it structured like this:
 ```json
 {
     message: "Unprocessable entity",
     errors: {}
 }
 ```
-where errors is an object of `Validator.ValidationErrors` defined in `validatorjs`.
 
+`errors` is automatically populated with the errors is an `Validator.ValidationErrors` object recieved from `validatorjs`.
+
+### Handling the exception in the express application
+In express you can set a custom error Handler to set the status code e the body of the response to match those of the `ValidationException`.
+
+Example:
 ```typescript
 function errorHandler(err, req, res, next) {
     if (err instanceof ValidationExcpetion) {
