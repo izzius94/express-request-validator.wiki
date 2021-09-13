@@ -1,7 +1,7 @@
-# Documentation of the source code
+## Documentation of the source code
 The source code is generated automatically using [Typedoc](https://typedoc.org/).
 
-## HTML based doc
+### HTML based doc
 To generate the doc one of the following commands.
 
 **With npm:**
@@ -14,7 +14,7 @@ To generate the doc one of the following commands.
     yarn docs
 ```
 
-## Doc for GitLab
+### Doc for GitLab
 To generate the doc one of the following commands.
 **With npm:**
 ```
