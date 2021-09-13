@@ -1,4 +1,4 @@
-# Failed validationa
+# Failed validation
 When a validation fail it will rise a `ValidationException`.
 This exception extend the `Error` class built on nodejs adding the following attributes:
 * code
