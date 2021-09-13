@@ -29,6 +29,8 @@ export default class :className extends HttpRequest {
 ```
 
 ### Creating a new request using the cli command
+To make things faster there is a cli command to agevoly create a new Validation class:
+
 ```
     npx @izzius94/express-request-validator create <className>
 ```
