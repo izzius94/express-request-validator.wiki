@@ -36,3 +36,5 @@ The client will recieve this JSON:
     }
 }
 ```
+
+[Previous](./Failed validation)
