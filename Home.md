@@ -33,7 +33,7 @@ export default class :className extends HttpRequest {
     npx @izzius94/express-request-validator create <className>
 ```
 
-Launching the command will show you the helper
+Launching the command with the option `--help` will show you the helper
 ```
     npx @izzius94/express-request-validator create --help
     
