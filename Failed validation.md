@@ -33,3 +33,5 @@ function errorHandler(err, req, res, next) {
     }
 }
 ```
+
+[Previous](./rules/Registering custom rules) [Next](./Attaching data to the response)
