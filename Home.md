@@ -1,3 +1,5 @@
+[![JavaScript Style Guide](https://img.shields.io/badge/code_style-standard-brightgreen.svg)](https://standardjs.com)
+
 This library use [validatorjs](https://www.npmjs.com/package/validatorjs) to implement a similar way to handle request like [laravel](https://laravel.com/docs/8.x/requests).
 
 # Installation
