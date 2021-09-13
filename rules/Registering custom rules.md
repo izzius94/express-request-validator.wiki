@@ -28,3 +28,5 @@ export default class Password extends HttpRequest {
     }
 }
 ```
+
+[Previous](./Available rules)
