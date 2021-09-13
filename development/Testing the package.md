@@ -39,4 +39,4 @@ To debug the package in Visul Studio code just add `launch.json` in the folder `
     }]
 }
 ```
-[Previous](./Conventions.md)
+[Previous](./Conventions.md) [Next](./Generating the docs.md)
