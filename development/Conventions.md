@@ -13,4 +13,4 @@ All functions, classes, class methods, class attributes ,variables, interfaces s
 - All files of the package should be put in `src/lib` folder except for `index.ts` and `cli.ts`
 - All tests should be put in the `test` folder
 
-[Next](./Testing the package.md)
+[Next](./Testing the package)
