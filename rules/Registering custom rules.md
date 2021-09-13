@@ -29,4 +29,4 @@ export default class Password extends HttpRequest {
 }
 ```
 
-[Previous](./Available rules)
+[Previous](./Available rules) [Next](../Failed validation)
