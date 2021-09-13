@@ -44,4 +44,4 @@ export default class MyRequest extends HttpRequest {
 
 Nested objects can also be validated. There are two ways to declare validation rules for nested objects. The first way is to declare the validation rules with a corresponding nested object structure that reflects the data. The second way is to declare validation rules with flattened key names.
 
-[Next](./Available rules)
+[Previous](../Home) [Next](./Available rules)
