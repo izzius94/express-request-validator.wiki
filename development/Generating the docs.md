@@ -1,3 +1,20 @@
+## Documentation of the package
+The documentation of the package is under git.
+Clone the repository from:
+
+**Using ssh**
+```
+    git clone git@gitlab.com:izzius94/express-request-validator.wiki.git
+```
+
+**Using https**
+```
+    git clone https://gitlab.com/izzius94/express-request-validator.wiki.git
+```
+
+The documentation is maintained using `gollum`. To install it please refer to [this guide](https://github.com/gollum/gollum/wiki/Installation)
+
+
 ## Documentation of the source code
 The source code is generated automatically using [Typedoc](https://typedoc.org/).
 
