@@ -1,4 +1,4 @@
-## Define rules
+## Defining rules
 
 To define your rules simply use the method `rules`
 
@@ -14,7 +14,7 @@ export default class :className extends HttpRequest {
 }
 ```
 
-## Define data to be validated
+## Defining data to be validated
 By default the validation process will use body of the request as data for the validation, but you can overwrite it via the method `data`
 
 ```typescript
