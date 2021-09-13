@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 ## Defining rules
 
 To define your rules simply use the method `rules`
