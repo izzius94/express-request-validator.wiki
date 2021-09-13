@@ -1,3 +1,5 @@
+[[_TOC_]]
+
 ## Documentation of the package
 The documentation of the package is under git.
 Clone the repository from:
