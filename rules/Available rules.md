@@ -1,4 +1,4 @@
-# Available Rules
+## Available Rules
 
 Validation rules do not have an implicit 'required'. If a field is undefined or an empty string, it will pass validation. If you want a validation to fail for undefined or '', use the required rule.
 
@@ -119,3 +119,5 @@ Validate that an attribute has a valid URL format
 The field under validation must match the given regular expression.
 
 **Note**: When using the regex pattern, it may be necessary to specify rules in an array instead of using pipe delimiters, especially if the regular expression contains a pipe character. For each backward slash that you used in your regex pattern, you must escape each one with another backward slash.
+
+[Previous](./Home) [Next](./Registering custom rules)
