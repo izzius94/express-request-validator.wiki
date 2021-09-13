@@ -43,4 +43,4 @@ To generate the doc one of the following commands.
     yarn docs-gitlab
 ```
 
-[Previous](./Testing the package.md)
+[Previous](./Testing the package)
