@@ -2,12 +2,12 @@
 
 To run the unit test simply one of the following commands.
 
-### if you use npm
+**If you use npm:**
 ```
     npm run test
 ```
 
-### if you use yarn
+**If you use yarn:**
 ```
     yarn test
 ```
