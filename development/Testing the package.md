@@ -1,4 +1,6 @@
-# Run unit test
+[[_TOC_]]
+
+## Running unit test
 
 To run the unit test simply one of the following commands.
 
@@ -13,7 +15,7 @@ To run the unit test simply one of the following commands.
 ```
 
 
-# Debug
+# Running debug
 ## Visual studo code
 To debug the package in Visul Studio code just add `launch.json` in the folder `.vscode`
 ```json
