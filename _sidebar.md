@@ -1,7 +1,7 @@
 # Basic Usage
 
 - [Creating a request](./Home)
-- [Rules](./Rules)
+- [Rules](./rules/Home)
   - [Available rules](./rules/Available rules)
   - [Registering custom rules](./rules/Registering custom rules)
 - [Failed validation](./Failed validation)
