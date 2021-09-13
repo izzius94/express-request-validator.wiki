@@ -1,4 +1,4 @@
-# Basic Usage
+# Table of contents
 
 - [Creating a request](./Home)
 - [Rules](./rules/Home)
