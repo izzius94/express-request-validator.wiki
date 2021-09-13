@@ -1,4 +1,4 @@
-# Table of contents
+**Table of contents**
 
 - [Creating a request](./Home)
 - [Rules](./rules/Home)
