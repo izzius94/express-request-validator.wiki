@@ -1,0 +1,7 @@
+---
+das.md: rules/Registering custom rules.md
+Rules.md: rules/Home.md
+rules/Home.md: rules/Available rules.md
+rules/Available rules.md: rules/Available ruless.md
+rules/Available ruless.md: rules/Available rules.md
+development/Home.md: development/Testing the package.md
